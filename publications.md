@@ -80,6 +80,12 @@ classes: wide
 
     <ul class="pub-list">
 
+        <li><span style="color:SteelBlue">[ToSN'26]</span> <b>Inter-trip Cooperation-based Courier Scheduling for Efficient Last-mile Delivery</b>
+            <span class="pub-tag-line"><span class="tag tag-mdm">Mobile Data Mining</span></span>
+            Wenjun Lyu, Yikang Zhang, Shuxin Zhong, Guang Yang, Haotian Wang, <b>Yi Ding</b>, Shuai Wang, Yunhuai Liu, Tian He, Desheng Zhang
+            <br><i>ACM Transactions on Sensor Networks, 2026</i>
+        </li>
+
         <li><span style="color:FireBrick">[RA-L'26]</span> <b>WM-DAgger: Enabling Efficient Data Aggregation for Imitation Learning with World Models</b>
             <span class="pub-tag-line"><span class="tag tag-embodied">Embodied AI</span></span>
             Anlan Yu*, Zaishu Chen, Peili Song, Zhiqing Hong, Haotian Wang, Desheng Zhang, Tian He, <b>Yi Ding</b>, Daqing Zhang
