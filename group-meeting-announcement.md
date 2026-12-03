@@ -15,8 +15,9 @@ For those attend on Zoom, the link is https://us06web.zoom.us/j/85870777989s
 
 For the group meeting this week (12/04, 9am CST), there is one agenda:
 
-We will continue the MobiCom’26 paper reading session, where @Tianyu Fang and @Zhelin Chu will each present a MobiCom’26 paper.
+We will continue the MobiCom’26 paper reading session, where @Ziqi Liu and @Zhelin Chu will each present a MobiCom’26 paper.
 
+The meeting will be online only.
 
 ## Next Week:
 
