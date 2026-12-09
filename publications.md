@@ -80,6 +80,13 @@ classes: wide
 
     <ul class="pub-list">
 
+        <li><span style="color:Gray">[arXiv'26]</span> <b>Validity Matters: Few-Shot Adaptive Curation of Simulation Trajectories for Sim-to-Real Robot Imitation Learning</b>
+            <span class="pub-tag-line"><span class="tag tag-embodied">Embodied AI</span></span>
+            Shanshan Wang*, Anlan Yu*, Zaishu Chen, Wenjun Lyu, Haotian Wang, Sijing Duan, <b>Yi Ding</b>, Yunhuai Liu, Desheng Zhang
+            <br><i>arXiv preprint arXiv:2612.01738, 2026</i>
+            <br>[<a href="https://arxiv.org/pdf/2612.01738">PDF</a>]
+        </li>
+
         <li><span style="color:SteelBlue">[ToSN'26]</span> <b>Inter-trip Cooperation-based Courier Scheduling for Efficient Last-mile Delivery</b>
             <span class="pub-tag-line"><span class="tag tag-mdm">Mobile Data Mining</span></span>
             Wenjun Lyu, Yikang Zhang, Shuxin Zhong, Guang Yang, Haotian Wang, <b>Yi Ding</b>, Shuai Wang, Yunhuai Liu, Tian He, Desheng Zhang
@@ -90,7 +97,7 @@ classes: wide
             <span class="pub-tag-line"><span class="tag tag-embodied">Embodied AI</span></span>
             Anlan Yu*, Zaishu Chen, Peili Song, Zhiqing Hong, Haotian Wang, Desheng Zhang, Tian He, <b>Yi Ding</b>, Daqing Zhang
             <br><i>IEEE Robotics and Automation Letters, 2026</i>
-            <br>[<a href="https://arxiv.org/abs/2604.11351">arXiv</a>]
+            <br>[<a href="https://arxiv.org/abs/2604.11351">arXiv</a>] [<a href="https://arxiv.org/pdf/2604.11351">PDF</a>]
         </li>
 
         <li><span style="color:DarkOliveGreen">[CV4Ecology'26]</span> <b>Can Edge-Deployable Vision--Language Models Identify Species?</b>
@@ -105,30 +112,35 @@ classes: wide
             <span class="pub-tag-line"><span class="tag tag-sms">Sensing &amp; Mobile Systems</span></span>
             Anlan Yu*, Zhiqing Hong, Jinkun Li, Shuting Pan, Haotian Wang, <b>Yi Ding</b>,  Daqing Zhang
             <br><i>Proceedings of the 32nd Annual International Conference on Mobile Computing And Networking</i>
+            <br>[<a href="https://dl.acm.org/doi/epdf/10.1145/3795866.3844154">PDF</a>]
         </li>
 
         <li><span style="color:RoyalBlue">[MobiCom'26]</span> <b>UltraLEGO: A Modular Ultra-Wideband Phased Array Platform for Wireless Sensing and Localization</b>
             <span class="pub-tag-line"><span class="tag tag-sms">Sensing &amp; Mobile Systems</span></span>
             Fangwei Zhang, Yimeng Liu, Franklin Wu, <b>Yi Ding</b>, Zhichao Cao, Ruofeng Liu
             <br><i>Proceedings of the 32nd Annual International Conference on Mobile Computing And Networking</i>
+            <br>[<a href="https://dl.acm.org/doi/epdf/10.1145/3795866.3844461">PDF</a>]
         </li>
 
         <li><span style="color:RoyalBlue">[MobiCom'26 Demo]</span> <b>Demo: UltraLEGO: A Modular Ultra-Wideband Phased Array Platform for Wireless Sensing and Localization</b>
             <span class="pub-tag-line"><span class="tag tag-sms">Sensing &amp; Mobile Systems</span></span>
             Fangwei Zhang, John Nowinski, Yimeng Liu, Moyan Lyu, Jiajun Wu, <b>Yi Ding</b>, Zhichao Cao, Ruofeng Liu
             <br><i>Proceedings of the 32nd Annual International Conference on Mobile Computing And Networking (Demo Session)</i>
+            <br>[<a href="https://dl.acm.org/doi/epdf/10.1145/3795866.3848435">PDF</a>]
         </li>
 
         <li><span style="color:RoyalBlue">[MobiCom'26 Demo]</span> <b>Demo: Osphra: Finding Odor Sources without Mapping Every Point</b>
             <span class="pub-tag-line"><span class="tag tag-sms">Sensing &amp; Mobile Systems</span></span>
             Hui-Ju Fan*, Xiao Yan*, <b>Yi Ding</b>
             <br><i>Proceedings of the 32nd Annual International Conference on Mobile Computing And Networking (Demo Session)</i>
+            <br>[<a href="https://dl.acm.org/doi/epdf/10.1145/3795866.3848444">PDF</a>]
         </li>
 
         <li><span style="color:RoyalBlue">[MobiCom'26 Demo]</span> <b>Demo: Can AI Agents Adapt to Your Daily Life? Horae, a Behavior-Aware Scheduler Grounded in Mobile Sensing</b>
             <span class="pub-tag-line"><span class="tag tag-sms-ai">Sensing &amp; Mobile Systems with AI</span></span>
             Sanskriti Aripineni*, Rishi Nandan Simhadri*, Khoa Tran*, Lakshana Srinivasachari*, Xiao Yan*, Yili Ren, Dong Li, <b>Yi Ding</b>
             <br><i>Proceedings of the 32nd Annual International Conference on Mobile Computing And Networking (Demo Session)</i>
+            <br>[<a href="https://dl.acm.org/doi/epdf/10.1145/3795866.3848481">PDF</a>]
         </li>
 
         <li><span style="color:SteelBlue">[TMC'26]</span> <b>Beyond Navigation: Unlocking the High-precision Sensing Potential of GNSS Signals</b>
