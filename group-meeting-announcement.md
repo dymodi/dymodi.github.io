@@ -4,7 +4,7 @@ title: "Group Meeting Announcement"
 permalink: /group-meeting-announcement/
 author_profile: true
 classes: wide
-date: 14/12/2026
+date: 17/12/2026
 ---
 
 For those attend in-person, the location is ECSS 4.910
@@ -17,7 +17,7 @@ For the group meeting this week (12/18, 9am CST), there is one agenda:
 
 Two undergraduate students in the group will introduce their project and experiment results on detection of a human passing by in front of the smartphone using a GPS signal. 
 
-It’ll be an in-person meeting.
+!! The meeting is changed to online only.
 
 ## Next Week:
 
